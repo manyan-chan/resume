@@ -1,0 +1,62 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage{resume}
+
+\hypersetup{
+  pdftitle={Man Yan Chan - Data and Analytics Engineer Resume},
+  pdfkeywords={Data Engineer, Analytics Engineer, Python, SQL, PostgreSQL, ETL, Pandas, NumPy, Polars, Plotly Dash, Financial Data, Astronomer, Anaconda, CI/CD}
+}
+
+\begin{document}
+
+\resumeheader{Data \& Analytics Engineer \;|\; Python ETL, SQL/PostgreSQL \& Financial Data Systems}
+
+\ressection{PROFESSIONAL SUMMARY}
+{\small Data and Software Engineer with 4+ years of experience building Python ETL pipelines, PostgreSQL analytical workflows, and interactive financial dashboards across HSBC, Barclays, and CACIB. Combines strong data-validation discipline, event-driven pipeline engineering, and Astronomer/Anaconda data credentials with ongoing MSc Financial Engineering training.}
+
+\ressection{TECHNICAL SKILLS}
+\skill{Data Engineering \& ETL}{Python, SQL, PostgreSQL, SQLite, Pandas, NumPy, Polars, ETL Pipeline Design, Data Validation \& Reconciliation, Pydantic, RSS/Market Data Ingestion}
+\skill{Analytics \& Visualisation}{Plotly Dash, Matplotlib, Streamlit, Financial Time-Series Analytics, Banking Book NPV/NII Reporting, NLTK Sentiment Analytics}
+\skill{Backend \& Systems}{Event-Driven Microservices, FastAPI, Flask, Django, C\#, Bash/Shell, FIX 4.4 Message Parsing, Automated Testing (SIT/UAT/Regression)}
+\skill{Infra \& Tooling}{Linux/Unix, Windows Server, AWS EC2, Git, GitHub Actions, Jenkins, TeamCity, CI/CD, Jira, ServiceNow}
+
+\ressection{PROFESSIONAL EXPERIENCE}
+
+\job{Crédit Agricole CIB (CACIB)}{Jan 2026 -- Present}{Production Engineer -- Credit Trading Desk}{Hong Kong}
+\begin{bullets}
+  \item Author SQL/PostgreSQL queries and Bash/Shell validation scripts to reconcile pricing, pre-trade risk, and trade lifecycle data on the ION Platform.
+  \item Investigate data inconsistencies and pricing discrepancies across Linux/Unix and Windows Server, driving root-cause analysis via ServiceNow and Jira.
+  \item Contribute C\# enhancements to front-office interest-rate derivatives trading software and support recurring IMM roll data checks.
+\end{bullets}
+
+\job{Barclays}{Jun 2024 -- Jun 2025}{Software Engineer -- Equities Derivatives Sales \& Trading}{}
+\begin{bullets}
+  \item Engineered Python event-driven microservices processing real-time order, pricing, and execution data for equities derivatives workflows.
+  \item Implemented FIX 4.4 message parsing, validation, Execution Reports, and Order Cancel/Replace flows supporting buy-side integrations.
+  \item Enhanced automated pricing and algorithmic execution pipelines in collaboration with front-office stakeholders and resolved message-level data defects.
+\end{bullets}
+
+\job{HSBC}{Jul 2022 -- Feb 2024}{Development Specialist -- Market Treasury IT, Global Banking \& Markets}{}
+\begin{bullets}
+  \item Designed and built Python ETL pipelines (Pandas, NumPy) transforming financial datasets for Banking Book Net Present Value (NPV) and Net Interest Income (NII) analytics.
+  \item Authored PostgreSQL queries, schema validations, and transformation workflows safeguarding data integrity for treasury reporting.
+  \item Built interactive Plotly Dash and Matplotlib analytics dashboards to monitor financial metrics and portfolio exposures; automated SIT, UAT, and regression testing.
+\end{bullets}
+
+\job{NineBarrack}{Jan 2022 -- May 2022}{Quant Developer (Part-time)}{}
+\begin{bullets}
+  \item Processed historical market data in Python (Pandas, NumPy) for technical-indicator backtests (Bollinger Bands, moving averages, RSI); deployed Flask/ReactJS dashboards on AWS EC2.
+\end{bullets}
+
+\ressection{SELECTED DATA ENGINEERING PROJECTS}
+\project{pandas-polars-comparison}{Python, Pandas, Polars, Streamlit}{https://github.com/manyan-chan/pandas-polars-comparison}{Interactive DataFrame benchmarking suite measuring execution speed across Pandas and Polars operations on configurable synthetic datasets.}
+\project{Financial-News-Sentiment-Analyzer}{Python, feedparser, NLTK, SQLite, Matplotlib}{https://github.com/manyan-chan/Financial-News-Sentiment-Analyzer}{Automated ETL and NLP analytics pipeline ingesting financial RSS feeds, storing scored sentiment time series in SQLite, and overlaying equity price trends.}
+
+\ressection{EDUCATION}
+\edu{WorldQuant University}{Apr 2025 -- Expected Apr 2027}{MSc in Financial Engineering \textit{(Applied Statistics, Time-Series Analysis, Machine Learning, Quantitative Modelling)}}
+\edu{The University of Hong Kong (HKU)}{Graduated Jun 2022}{BBA in Information Systems and Computer Science --- Second Class Honours (Upper Division)}
+
+\ressection{CERTIFICATIONS \& LANGUAGES}
+{\small\textbf{Certifications:} Astronomer Data Engineering Foundations; Anaconda Python for Data Science Professional Certificate; OpenEDG Python Institute Professional Certificate; Canonical Ubuntu Linux Professional; HackerRank Software Engineer; CFA Investment Foundations; Bloomberg Market Concepts.\par\vspace{1.5pt}
+\textbf{Languages:} English \;\textbar\; Cantonese \;\textbar\; Putonghua}
+
+\end{document}

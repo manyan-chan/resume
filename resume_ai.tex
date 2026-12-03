@@ -1,0 +1,59 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage{resume}
+
+\hypersetup{
+  pdftitle={Man Yan Chan - AI and Machine Learning Engineer Resume},
+  pdfkeywords={AI Engineer, Machine Learning Engineer, Python, TensorFlow, scikit-learn, NLP, NLTK, Gemini LLM API, Data Pipelines, MSc Financial Engineering}
+}
+
+\begin{document}
+
+\resumeheader{AI / Machine Learning Engineer \;|\; Applied AI, Python Systems \& Financial Data}
+
+\ressection{PROFESSIONAL SUMMARY}
+{\small Software Engineer and MSc Financial Engineering candidate with 4+ years of production Python, data engineering, and front-office financial systems experience across CACIB, Barclays, and HSBC. Combines production-grade backend/ETL engineering with hands-on applied AI projects in LLM multimodal integration (Google Gemini), deep-learning time-series forecasting (TensorFlow/LSTM), and financial NLP sentiment pipelines.}
+
+\ressection{AI, ML \& TECHNICAL SKILLS}
+\skill{AI / ML \& NLP}{TensorFlow, scikit-learn, LSTM Time-Series Forecasting, NLP Sentiment Analysis (NLTK), Multimodal LLM API Integration (Google Gemini, ElevenLabs TTS), Applied Statistics, Quantitative Modelling}
+\skill{Data \& Engineering}{Python, SQL/PostgreSQL, SQLite, Pandas, NumPy, Polars, ETL Pipelines, Pydantic, FastAPI, Flask, Streamlit, Plotly Dash, Matplotlib}
+\skill{Software \& Production}{C\#, Java, C++, JavaScript, Bash/Shell, Event-Driven Microservices, REST APIs, AWS EC2, Linux/Unix, Git, GitHub Actions, Jenkins, TeamCity, CI/CD, Test Automation}
+
+\ressection{APPLIED AI \& MACHINE LEARNING PROJECTS}
+\project{Financial-News-Sentiment-Analyzer}{Python, NLTK, feedparser, SQLite, yfinance, Matplotlib}{https://github.com/manyan-chan/Financial-News-Sentiment-Analyzer}{End-to-end NLP data pipeline ingesting financial RSS feeds, computing sentiment scores with NLTK, persisting time-series records in SQLite, and correlating sentiment trends against equity price movements.}
+\project{LSTM-Trading-Strategy-Demo}{Python, TensorFlow, scikit-learn, Streamlit, Plotly}{https://github.com/manyan-chan/LSTM-Trading-Strategy-Demo}{Deep-learning time-series forecasting application training LSTM neural networks on historical market data (yfinance) with feature scaling (scikit-learn) to generate and visualise systematic trading signals.}
+\project{gemini-mcq-bot}{Python, Google Gemini API, ElevenLabs, Pillow}{https://github.com/manyan-chan/gemini-mcq-bot}{Multimodal LLM assistant capturing text and screenshot inputs via hotkey triggers, querying Google Gemini vision/text models for automated reasoning, and synthesising spoken responses via ElevenLabs.}
+
+\ressection{PROFESSIONAL EXPERIENCE}
+
+\job{Crédit Agricole CIB (CACIB)}{Jan 2026 -- Present}{Production Engineer -- Credit Trading Desk}{Hong Kong}
+\begin{bullets}
+  \item Develop C\# application enhancements for front-office electronic trading software in interest-rate derivatives and investigate pricing, pre-trade risk, and trade-lifecycle anomalies across Linux/Unix and Windows Server.
+  \item Author SQL/PostgreSQL queries and shell automation scripts to validate large production datasets, perform root-cause analysis, and maintain high-availability trading operations on the ION Platform.
+\end{bullets}
+
+\job{Barclays}{Jun 2024 -- Jun 2025}{Software Engineer -- Equities Derivatives Sales \& Trading}{}
+\begin{bullets}
+  \item Built Python event-driven microservices supporting real-time equities derivatives workflows, automated pricing engines, and algorithmic execution modules.
+  \item Implemented FIX 4.4 protocol integrations (session management, message parsing/validation, Execution Reports, Order Cancel/Replace) and resolved production integration defects with buy-side counterparties.
+\end{bullets}
+
+\job{HSBC}{Jul 2022 -- Feb 2024}{Development Specialist -- Market Treasury IT, Global Banking \& Markets}{}
+\begin{bullets}
+  \item Engineered scalable Python ETL and feature-preparation workflows with Pandas, NumPy, and PostgreSQL for Banking Book Net Present Value (NPV) and Net Interest Income (NII) analytics.
+  \item Built interactive analytical dashboards (Plotly Dash, Matplotlib) and automated SIT, UAT, and regression test workflows to ensure data accuracy and pipeline stability.
+\end{bullets}
+
+\job{NineBarrack}{Jan 2022 -- May 2022}{Quant Developer (Part-time)}{}
+\begin{bullets}
+  \item Developed Python quantitative backtesting pipelines (Pandas, NumPy) evaluating technical-indicator signals (Bollinger Bands, moving averages, RSI) on historical market datasets; deployed Flask/ReactJS dashboards on AWS EC2 with CI/CD.
+\end{bullets}
+
+\ressection{EDUCATION}
+\edu{WorldQuant University}{Apr 2025 -- Expected Apr 2027}{MSc in Financial Engineering \textit{(Focus: Machine Learning, Time-Series Analysis, Quantitative Modelling, Applied Statistics, Portfolio Optimization)}}
+\edu{The University of Hong Kong (HKU)}{Graduated Jun 2022}{BBA in Information Systems and Computer Science --- Second Class Honours (Upper Division)}
+
+\ressection{CERTIFICATIONS \& LANGUAGES}
+{\small\textbf{Certifications:} Anaconda Python for Data Science Professional Certificate; Astronomer Data Engineering Foundations; OpenEDG Python Institute Professional Certificate; HackerRank Software Engineer; Canonical Ubuntu Linux Professional; CFA Investment Foundations; Bloomberg Market Concepts.\par\vspace{1.5pt}
+\textbf{Languages:} English \;\textbar\; Cantonese \;\textbar\; Putonghua}
+
+\end{document}

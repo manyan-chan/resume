@@ -1,0 +1,93 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{resume}[2026/12/03 Clean single-page ATS-friendly resume style]
+
+\RequirePackage[a4paper,left=1.25cm,right=1.25cm,top=0.95cm,bottom=0.95cm]{geometry}
+\RequirePackage[T1]{fontenc}
+\RequirePackage[utf8]{inputenc}
+\RequirePackage{lmodern}
+\RequirePackage{microtype}
+\RequirePackage{xcolor}
+\RequirePackage{hyperref}
+\RequirePackage{tabularx}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{0pt}
+\linespread{0.985}
+
+\definecolor{accent}{HTML}{17365D}
+\definecolor{muted}{HTML}{4A5568}
+
+\hypersetup{
+  colorlinks=true,
+  urlcolor=accent,
+  linkcolor=accent,
+  pdfauthor={Man Yan Chan},
+  pdfcreator={LaTeX}
+}
+
+% Header with customizable target-role subtitle
+\newcommand{\resumeheader}[1]{%
+  \begin{center}
+    {\LARGE\bfseries\color{accent} MAN YAN CHAN}\\[1.5pt]
+    {\small\bfseries\color{muted} #1}\\[2.5pt]
+    {\small
+      Hong Kong \;\textbar\; +852 5692 4792 \;\textbar\;
+      \href{mailto:richard.mychan@gmail.com}{richard.mychan@gmail.com} \;\textbar\;
+      \href{https://github.com/manyan-chan}{github.com/manyan-chan} \;\textbar\;
+      \href{https://www.linkedin.com/in/richard-chanmy}{LinkedIn} \;\textbar\;
+      \href{https://manyan-chan.github.io}{Portfolio}
+    }
+  \end{center}
+  \vspace{-6pt}
+}
+
+% Section heading with thin accent rule
+\newcommand{\ressection}[1]{%
+  \vspace{5.5pt}%
+  {\normalsize\bfseries\color{accent} #1}\par
+  \vspace{1.5pt}%
+  {\color{accent}\hrule height 0.6pt}%
+  \vspace{3.5pt}%
+}
+
+% Job entry: Company, Dates, Role, Location (location optional)
+\newcommand{\job}[4]{%
+  \vspace{2.5pt}%
+  \textbf{#1}\hfill{\small\color{muted} #2}\\[0.5pt]
+  \textit{#3}\hfill{\small\color{muted} #4}\par
+  \vspace{1pt}%
+}
+
+% Tight ATS-friendly bullet list
+\newenvironment{bullets}{%
+  \begin{list}{\textbullet}{%
+    \setlength{\leftmargin}{11pt}%
+    \setlength{\labelwidth}{5.5pt}%
+    \setlength{\labelsep}{4pt}%
+    \setlength{\itemsep}{1.2pt}%
+    \setlength{\topsep}{1pt}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\partopsep}{0pt}%
+  }%
+  \small
+}{\end{list}\vspace{1.5pt}}
+
+% Skill row
+\newcommand{\skill}[2]{{\small\textbf{#1:} #2}\par\vspace{1.4pt}}
+
+% Project entry: Title, Tech stack, URL, Description
+\newcommand{\project}[4]{%
+  \vspace{1.2pt}%
+  {\small\textbf{\href{#3}{#1}} {\color{muted}\textbar\ \textit{#2}} --- #4}\par
+  \vspace{1.2pt}%
+}
+
+% Education entry: School, Dates, Degree
+\newcommand{\edu}[3]{%
+  \vspace{1.2pt}%
+  {\small\textbf{#1}\hfill{\color{muted} #2}\\[0.5pt]
+  #3}\par
+  \vspace{1.5pt}%
+}

@@ -1,126 +1,62 @@
 \documentclass[10pt,a4paper]{article}
-\usepackage[a4paper,left=1.7cm,right=1.7cm,top=1.55cm,bottom=1.55cm]{geometry}
-\usepackage[T1]{fontenc}
-\usepackage{lmodern}
-\usepackage{microtype}
-\usepackage{xcolor}
-\usepackage[hidelinks]{hyperref}
-\usepackage{tabularx}
+\usepackage{resume}
 
-\pagestyle{empty}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{0pt}
-\setlength{\tabcolsep}{0pt}
-\linespread{1.015}
-
-\definecolor{accent}{HTML}{17365D}
-\definecolor{muted}{HTML}{555555}
-
-\newcommand{\ressection}[1]{%
-  \vspace{12pt}{\large\bfseries\color{accent}#1}\par
-  \vspace{4pt}\hrule height 0.5pt\vspace{7pt}}
-
-\newcommand{\job}[4]{%
-  \vspace{7pt}\textbf{#1}\hfill{\small #2}\\[1pt]
-  \textit{#3}\hfill{\small\color{muted}#4}\par\vspace{2pt}}
-
-\newenvironment{bullets}{%
-  \begin{list}{\textbullet}{%
-    \setlength{\leftmargin}{14pt}%
-    \setlength{\labelwidth}{8pt}%
-    \setlength{\labelsep}{5pt}%
-    \setlength{\itemsep}{4pt}%
-    \setlength{\topsep}{4pt}%
-    \setlength{\parsep}{0pt}%
-    \setlength{\partopsep}{0pt}%
-  }%
-}{\end{list}\vspace{3pt}}
-
-\newcommand{\skill}[2]{\textbf{#1:} #2\par\vspace{4pt}}
+\hypersetup{
+  pdftitle={Man Yan Chan - Quantitative Developer Resume},
+  pdfkeywords={Quantitative Developer, Quant Dev, Financial Engineering, Python, CSharp, FIX 4.4, Algorithmic Execution, Pricing, Backtesting, SABR, Yield Curve, Derivatives, WorldQuant University}
+}
 
 \begin{document}
 
-\begin{center}
-  {\LARGE\bfseries\color{accent} MAN YAN CHAN}\\[5pt]
-  Hong Kong \;|\; +852 56924792 \;|\;
-  \href{mailto:richard.mychan@gmail.com}{richard.mychan@gmail.com}\\[3pt]
-  \href{https://github.com/manyan-chan}{GitHub} \;|\;
-  \href{https://www.linkedin.com/in/richard-chanmy}{LinkedIn} \;|\;
-  \href{https://manyan-chan.github.io}{Portfolio}
-\end{center}
-
-\vspace{1pt}
+\resumeheader{Quantitative Developer \;|\; Electronic Trading, Pricing \& Financial Engineering}
 
 \ressection{PROFESSIONAL SUMMARY}
-
-Quantitative Developer with experience in financial technology, electronic trading and Python-based strategy development. Combines software engineering experience across equities derivatives, credit trading and treasury analytics with practical backtesting, financial data processing and ongoing MSc Financial Engineering studies.
+{\small Quantitative Developer and MSc Financial Engineering candidate with 4+ years of front-office financial technology experience across equities derivatives, credit trading, interest-rate derivatives, and market treasury. Combines production Python/C\# electronic trading and FIX 4.4 engineering with quantitative backtesting, derivatives pricing models, and financial data pipelines.}
 
 \ressection{QUANTITATIVE \& TECHNICAL SKILLS}
-
-\skill{Strategy Development}{Python backtesting, technical indicators, Bollinger Bands, moving averages, RSI, historical market-data analysis, strategy evaluation}
-
-\skill{Financial Markets}{Equities derivatives, credit trading, interest-rate derivatives, electronic trading, pricing workflows, order lifecycle, Banking Book NPV/NII}
-
-\skill{Data \& Analytics}{Pandas, NumPy, PostgreSQL, ETL, financial data processing, Matplotlib, Plotly Dash}
-
-\skill{Software Engineering}{Python, C\#, Java, C++, JavaScript, SQL, Bash/Shell, FastAPI, Flask, Django, ReactJS, microservices, FIX 4.4}
-
-\skill{Platforms \& Tools}{ION Platform, OMS/EMS, AWS EC2, Linux/Unix, Windows Server, Git, Jenkins, TeamCity, CI/CD}
+\skill{Quantitative Finance}{Derivatives Pricing (Black-Scholes, SABR Volatility Smile, Monte Carlo), Nelson-Siegel-Svensson Yield Curve Fitting, Backtesting, Technical Signals (Bollinger Bands, MA, RSI), Banking Book NPV/NII, Time-Series Analysis}
+\skill{Trading \& Markets}{Equities Derivatives, Credit Trading, Interest-Rate Derivatives, Electronic Trading, Automated Pricing, Algorithmic Execution, FIX 4.4, ION Platform, OMS/EMS, Pre-Trade Risk}
+\skill{Programming \& Data}{Python, C\#, SQL/PostgreSQL, C++, Java, Bash/Shell, NumPy, Pandas, Polars, TensorFlow, scikit-learn, FastAPI, Flask, Streamlit, Plotly Dash, Matplotlib}
+\skill{Engineering \& Infra}{Event-Driven Microservices, Linux/Unix, Windows Server, AWS EC2, Git, GitHub Actions, Jenkins, TeamCity, CI/CD}
 
 \ressection{PROFESSIONAL EXPERIENCE}
 
 \job{Crédit Agricole CIB (CACIB)}{Jan 2026 -- Present}{Production Engineer -- Credit Trading Desk}{Hong Kong}
-
 \begin{bullets}
-  \item Contribute C\# application functionality and enhancements to in-house front-office trading software supporting electronic trading of interest-rate derivatives, collaborating with trading and technical teams.
-  \item Support credit-trading operations on the ION Platform across Windows Server, on-premises servers and Linux/Unix environments.
-  \item Investigate pricing discrepancies, pre-trade risk validation errors, order configuration and trade lifecycle issues; perform root-cause analysis and coordinate incident resolution.
-  \item Assist with BAU workflows, including IMM rolls, trade checks and platform investigations.
-  \item Use SQL/PostgreSQL and shell scripts for troubleshooting and data validation; manage incidents and changes through ServiceNow and Jira.
+  \item Engineer C\# enhancements for in-house front-office electronic trading software supporting interest-rate derivatives in collaboration with desk traders and quantitative/engineering teams.
+  \item Investigate pricing discrepancies, quote feasibility anomalies, pre-trade risk validation failures, and trade lifecycle breaks across credit trading platforms (ION Platform) using SQL/PostgreSQL and shell diagnostics.
+  \item Support BAU credit desk operations including IMM rolls, trade checks, and scenario simulations across Linux/Unix and Windows Server environments.
 \end{bullets}
 
 \job{Barclays}{Jun 2024 -- Jun 2025}{Software Engineer -- Equities Derivatives Sales \& Trading}{}
-
 \begin{bullets}
-  \item Developed Python event-driven microservices and front-office application components supporting equities derivatives trading workflows.
-  \item Implemented FIX 4.4 integration functionality, including session management, message parsing and validation, Execution Reports, and Order Cancel/Replace.
-  \item Worked on automated pricing and algorithmic execution components and supported integration with buy-side institutions.
+  \item Built and enhanced automated pricing and algorithmic execution components in Python in partnership with front-office equities derivatives sales and trading teams.
+  \item Engineered Python event-driven microservices and FIX 4.4 integrations (session management, message parsing/validation, Execution Reports, Order Cancel/Replace) supporting buy-side electronic trading connectivity.
 \end{bullets}
 
-\newpage
-
-\ressection{PROFESSIONAL EXPERIENCE (CONTINUED)}
-
 \job{HSBC}{Jul 2022 -- Feb 2024}{Development Specialist -- Market Treasury IT, Global Banking \& Markets}{}
-
 \begin{bullets}
-  \item Built Python ETL and data-processing workflows using Pandas and NumPy for Banking Book NPV and NII analytics.
-  \item Queried and validated financial datasets in PostgreSQL and developed dashboards using Plotly Dash and Matplotlib.
-  \item Supported SIT, UAT and regression testing, including test automation and defect investigation.
+  \item Built Python ETL and quantitative data-processing pipelines (Pandas, NumPy, PostgreSQL) supporting Banking Book Net Present Value (NPV) and Net Interest Income (NII) analytics.
+  \item Developed interactive financial risk and analytics dashboards (Plotly Dash, Matplotlib) and automated SIT/UAT regression testing.
 \end{bullets}
 
 \job{NineBarrack}{Jan 2022 -- May 2022}{Quant Developer (Part-time)}{}
-
 \begin{bullets}
-  \item Developed Python backtesting workflows with Pandas and NumPy to evaluate technical-indicator-based trading strategies.
-  \item Implemented signals using Bollinger Bands, moving averages and RSI, and analysed historical market data.
-  \item Built strategy dashboards with Flask, ReactJS and Socket.IO; used AWS EC2 and CI/CD workflows for deployment.
+  \item Developed Python backtesting frameworks (Pandas, NumPy) evaluating systematic technical-indicator strategies (Bollinger Bands, moving averages, RSI) across historical market data.
+  \item Built real-time monitoring and strategy dashboards (Flask, ReactJS, Socket.IO) deployed on AWS EC2 with CI/CD.
 \end{bullets}
 
+\ressection{SELECTED QUANTITATIVE PROJECTS}
+\project{SABR-Volatility-Model-Showcase}{Python, Streamlit, NumPy}{https://github.com/manyan-chan/SABR-Volatility-Model-Showcase}{Interactive stochastic volatility explorer implementing Hagan et al.\ (2002) analytical approximation to compute and visualise Black-Scholes implied volatility smiles.}
+\project{Yield-Curve-Modeler-Nelson-Siegel-Svensson}{Python, Streamlit, NumPy}{https://github.com/manyan-chan/Yield-Curve-Modeler-Nelson-Siegel-Svensson}{Interactive NSS yield curve calibration tool fitting market yield curves and pricing fixed-income bonds from fitted term structures.}
+\project{LSTM-Trading-Strategy-Demo}{Python, TensorFlow, scikit-learn, Plotly}{https://github.com/manyan-chan/LSTM-Trading-Strategy-Demo}{LSTM neural-network time-series demo generating and visualising systematic trading signals from historical equity data.}
+
 \ressection{EDUCATION}
+\edu{WorldQuant University}{Apr 2025 -- Expected Apr 2027}{MSc in Financial Engineering \textit{(Quantitative Modelling, Financial Theory, Time-Series Analysis, Machine Learning, Portfolio Optimization)}}
+\edu{The University of Hong Kong (HKU)}{Graduated Jun 2022}{BBA in Information Systems and Computer Science --- Second Class Honours (Upper Division)}
 
-\textbf{WorldQuant University} \hfill {\small Apr 2025 -- Expected Apr 2027}\\[2pt]
-MSc in Financial Engineering\\[7pt]
-
-\textbf{The University of Hong Kong (HKU)} \hfill {\small Graduated Jun 2022}\\[2pt]
-BBA in Information Systems and Computer Science; Second Class Honours (Upper Division)
-
-\ressection{CERTIFICATIONS}
-
-CFA Institute Investment Foundations; Bloomberg Market Concepts; Python Institute Programming with Python Professional Certificate; Anaconda Python for Data Science Professional Certificate; Data Engineering Foundations (Astronomer); Ubuntu Linux Professional Certificate (Canonical); HackerRank Software Engineer Certificate and Problem Solving (Intermediate); Cisco Certificate in Ethical Hacking.
-
-\ressection{LANGUAGES}
-
-English \;|\; Cantonese \;|\; Putonghua
+\ressection{CERTIFICATIONS \& LANGUAGES}
+{\small\textbf{Certifications:} CFA Institute Investment Foundations; Bloomberg Market Concepts; Anaconda Python for Data Science; OpenEDG Python Institute Professional Certificate; Astronomer Data Engineering Foundations; HackerRank Software Engineer.\par\vspace{1.5pt}
+\textbf{Languages:} English \;\textbar\; Cantonese \;\textbar\; Putonghua}
 
 \end{document}

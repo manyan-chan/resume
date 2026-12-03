@@ -6,12 +6,14 @@ on:
     branches: [main]
     paths:
       - '**.tex'
+      - '**.sty'
       - '.github/workflows/compile-resume.yml'
 
   pull_request:
     branches: [main]
     paths:
       - '**.tex'
+      - '**.sty'
       - '.github/workflows/compile-resume.yml'
 
   workflow_dispatch:
